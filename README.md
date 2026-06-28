@@ -74,6 +74,7 @@ Core Features
    AI processing.
 
 9. Performance & Security
+    
    Smart Blob Caching: The compiler only
    updates the Blob URLs for files that
    have been modified, drastically reducing
